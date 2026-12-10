@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-12-09T20:48:06.934Z",
+  "collectedAt": "2026-12-10T14:23:20.168Z",
   "sourceUrl": "https://render.qmuse.pub/p/muse/8079593307628562/index.html",
   "sourceLabel": "用户提供的 QMuse 公开案例索引",
   "verification": "引用索引；未逐一复核原帖或复现实验。指标为来源快照。",
@@ -14307,7 +14307,7 @@
       "verification": "由 GitHub 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
       "collectorSource": "github",
       "firstSeenAt": "2026-09-20T08:43:49.700Z",
-      "lastSeenAt": "2026-12-09T20:48:06.934Z",
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
       "contentUpdatedAt": "2026-09-21T12:43:45.137Z"
     },
     {
@@ -14369,7 +14369,7 @@
       "verification": "由 GitHub 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
       "collectorSource": "github",
       "firstSeenAt": "2026-09-20T08:43:49.700Z",
-      "lastSeenAt": "2026-12-09T03:43:43.782Z",
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
       "contentUpdatedAt": "2026-09-20T08:43:49.700Z"
     },
     {
@@ -14526,7 +14526,7 @@
       "verification": "由 GitHub 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
       "collectorSource": "github",
       "firstSeenAt": "2026-09-20T08:43:49.700Z",
-      "lastSeenAt": "2026-12-09T03:43:43.782Z",
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
       "contentUpdatedAt": "2026-09-20T09:32:38.116Z"
     },
     {
@@ -15329,7 +15329,7 @@
       "verification": "由 GitHub 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
       "collectorSource": "github",
       "firstSeenAt": "2026-09-20T08:43:49.700Z",
-      "lastSeenAt": "2026-12-09T03:43:43.782Z",
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
       "contentUpdatedAt": "2026-09-20T08:43:49.700Z"
     },
     {
@@ -15431,8 +15431,8 @@
       "id": "github-1376809003",
       "canonicalUrl": "https://github.com/everyinfra/jev-radar",
       "title": "everyinfra/jev-radar",
-      "summary": "📡 The most rigorously verified tracker of the Jev (TypeSafe AI System One) ecosystem — 3844 confidence-graded entries (A2925·B919) · last scan 2026-12-09 · bilingual EN/中文 · API access guide Topics: ai-agents, awesome, decision-model, jev, llm, monitoring, system-one, typesafe, whitepaper",
-      "text": "📡 The most rigorously verified tracker of the Jev (TypeSafe AI System One) ecosystem — 3844 confidence-graded entries (A2925·B919) · last scan 2026-12-09 · bilingual EN/中文 · API access guide Topics: ai-agents, awesome, decision-model, jev, llm, monitoring, system-one, typesafe, whitepaper",
+      "summary": "📡 The most rigorously verified tracker of the Jev (TypeSafe AI System One) ecosystem — 3844 confidence-graded entries (A2925·B919) · last scan 2026-12-10 · bilingual EN/中文 · API access guide Topics: ai-agents, awesome, decision-model, jev, llm, monitoring, system-one, typesafe, whitepaper",
+      "text": "📡 The most rigorously verified tracker of the Jev (TypeSafe AI System One) ecosystem — 3844 confidence-graded entries (A2925·B919) · last scan 2026-12-10 · bilingual EN/中文 · API access guide Topics: ai-agents, awesome, decision-model, jev, llm, monitoring, system-one, typesafe, whitepaper",
       "author": {
         "name": "everyinfra",
         "screenName": "everyinfra"
@@ -15457,8 +15457,8 @@
       "verification": "由 GitHub 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
       "collectorSource": "github",
       "firstSeenAt": "2026-09-20T08:43:49.700Z",
-      "lastSeenAt": "2026-12-09T20:48:06.934Z",
-      "contentUpdatedAt": "2026-12-09T20:48:06.934Z"
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
+      "contentUpdatedAt": "2026-12-10T14:23:20.168Z"
     },
     {
       "id": "github-1375135053",
@@ -15614,7 +15614,7 @@
       "verification": "由 GitHub 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
       "collectorSource": "github",
       "firstSeenAt": "2026-09-20T08:43:49.700Z",
-      "lastSeenAt": "2026-12-09T20:48:06.934Z",
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
       "contentUpdatedAt": "2026-09-20T08:43:49.700Z"
     },
     {
@@ -18527,7 +18527,7 @@
       "verification": "由 GitHub 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
       "collectorSource": "github",
       "firstSeenAt": "2026-09-20T08:43:49.700Z",
-      "lastSeenAt": "2026-12-08T18:14:07.916Z",
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
       "contentUpdatedAt": "2026-09-20T08:43:49.700Z"
     },
     {
@@ -19230,7 +19230,7 @@
       "verification": "由 GitHub 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
       "collectorSource": "github",
       "firstSeenAt": "2026-09-20T08:43:49.700Z",
-      "lastSeenAt": "2026-12-09T20:48:06.934Z",
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
       "contentUpdatedAt": "2026-09-20T08:43:49.700Z"
     },
     {
@@ -31036,7 +31036,7 @@
       "verification": "由 GitHub 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
       "collectorSource": "github",
       "firstSeenAt": "2026-09-20T08:46:20.441Z",
-      "lastSeenAt": "2026-12-09T03:43:43.782Z",
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
       "contentUpdatedAt": "2026-09-20T08:46:20.441Z"
     },
     {
@@ -32025,7 +32025,7 @@
       "verification": "由 GitHub 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
       "collectorSource": "github",
       "firstSeenAt": "2026-09-20T08:46:20.441Z",
-      "lastSeenAt": "2026-11-06T19:20:51.322Z",
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
       "contentUpdatedAt": "2026-09-20T08:46:20.441Z"
     },
     {
@@ -32087,7 +32087,7 @@
       "verification": "由 GitHub 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
       "collectorSource": "github",
       "firstSeenAt": "2026-09-20T08:46:20.441Z",
-      "lastSeenAt": "2026-12-09T20:48:06.934Z",
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
       "contentUpdatedAt": "2026-09-20T08:46:20.441Z"
     },
     {
@@ -33966,7 +33966,7 @@
       "verification": "由 GitHub 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
       "collectorSource": "github",
       "firstSeenAt": "2026-09-20T08:46:20.441Z",
-      "lastSeenAt": "2026-12-09T20:48:06.934Z",
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
       "contentUpdatedAt": "2026-09-20T08:46:20.441Z"
     },
     {
@@ -39098,7 +39098,7 @@
       "verification": "由 GitHub 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
       "collectorSource": "github",
       "firstSeenAt": "2026-09-20T09:32:38.116Z",
-      "lastSeenAt": "2026-12-09T20:48:06.934Z",
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
       "contentUpdatedAt": "2026-09-24T17:07:28.689Z"
     },
     {
@@ -39309,7 +39309,7 @@
       "verification": "由 GitHub 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
       "collectorSource": "github",
       "firstSeenAt": "2026-09-20T09:32:38.116Z",
-      "lastSeenAt": "2026-11-12T00:37:49.035Z",
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
       "contentUpdatedAt": "2026-09-20T09:32:38.116Z"
     },
     {
@@ -45711,7 +45711,7 @@
       "verification": "由 GitHub 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
       "collectorSource": "github",
       "firstSeenAt": "2026-09-20T09:41:01.562Z",
-      "lastSeenAt": "2026-09-20T09:41:01.562Z",
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
       "contentUpdatedAt": "2026-09-20T09:41:01.562Z"
     },
     {
@@ -45740,7 +45740,7 @@
       "verification": "由 GitHub 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
       "collectorSource": "github",
       "firstSeenAt": "2026-09-20T09:41:01.562Z",
-      "lastSeenAt": "2026-12-05T07:38:22.354Z",
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
       "contentUpdatedAt": "2026-09-20T09:41:01.562Z"
     },
     {
@@ -49436,7 +49436,7 @@
       "verification": "由 GitHub 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
       "collectorSource": "github",
       "firstSeenAt": "2026-09-20T16:02:25.955Z",
-      "lastSeenAt": "2026-12-09T20:48:06.934Z",
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
       "contentUpdatedAt": "2026-09-20T16:02:25.955Z"
     },
     {
@@ -57628,7 +57628,7 @@
       "verification": "由 GitHub 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
       "collectorSource": "github",
       "firstSeenAt": "2026-09-21T12:43:45.137Z",
-      "lastSeenAt": "2026-12-09T20:48:06.934Z",
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
       "contentUpdatedAt": "2026-09-21T12:43:45.137Z"
     },
     {
@@ -60927,7 +60927,7 @@
       "verification": "由 GitHub 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
       "collectorSource": "github",
       "firstSeenAt": "2026-09-21T12:43:45.137Z",
-      "lastSeenAt": "2026-11-06T06:36:24.768Z",
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
       "contentUpdatedAt": "2026-09-21T12:43:45.137Z"
     },
     {
@@ -64920,7 +64920,7 @@
       "verification": "由 GitHub 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
       "collectorSource": "github",
       "firstSeenAt": "2026-09-21T21:57:08.786Z",
-      "lastSeenAt": "2026-12-09T03:43:43.782Z",
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
       "contentUpdatedAt": "2026-09-21T21:57:08.786Z"
     },
     {
@@ -67912,7 +67912,7 @@
       "verification": "由 GitHub 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
       "collectorSource": "github",
       "firstSeenAt": "2026-09-22T04:51:04.256Z",
-      "lastSeenAt": "2026-12-09T20:48:06.934Z",
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
       "contentUpdatedAt": "2026-11-05T19:54:03.200Z"
     },
     {
@@ -72420,7 +72420,7 @@
       "verification": "由 GitHub 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
       "collectorSource": "github",
       "firstSeenAt": "2026-09-22T11:33:58.579Z",
-      "lastSeenAt": "2026-12-09T20:48:06.934Z",
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
       "contentUpdatedAt": "2026-09-22T11:33:58.579Z"
     },
     {
@@ -73422,8 +73422,8 @@
       "id": "github-1375856142",
       "canonicalUrl": "https://github.com/pCwOrM/werr",
       "title": "pCwOrM/werr",
-      "summary": "Zero-memory System-1 decision engine & TypeSafe Jev runtime powered by Procedural Boundary Dynamics (The Zero-VRAM Gauntlet). Topics: air-gapped, decision-engine, deterministic, edge-ai, fractal-intelligence, fractal-synthesis, github-pages, llm-alternative, low-latency, neuro-symbolic, polynomial-escape-dynamics, procedural-boundary-dynamics, python, system-one, type-safe, zero-memory",
-      "text": "Zero-memory System-1 decision engine & TypeSafe Jev runtime powered by Procedural Boundary Dynamics (The Zero-VRAM Gauntlet). Topics: air-gapped, decision-engine, deterministic, edge-ai, fractal-intelligence, fractal-synthesis, github-pages, llm-alternative, low-latency, neuro-symbolic, polynomial-escape-dynamics, procedural-boundary-dynamics, python, system-one, type-safe, zero-memory",
+      "summary": "Constant-Storage (24-Byte) System-1 decision engine & TypeSafe Jev runtime powered by Complex Quadratic Boundary Dynamics and Z/9Z Modular Residue Rings. Topics: air-gapped, constant-storage, decision-engine, deterministic, edge-ai, fractal-intelligence, fractal-synthesis, github-pages, llm-alternative, low-latency, neuro-symbolic, polynomial-escape-dynamics, procedural-boundary-dynamics, python, system-one, type-safe",
+      "text": "Constant-Storage (24-Byte) System-1 decision engine & TypeSafe Jev runtime powered by Complex Quadratic Boundary Dynamics and Z/9Z Modular Residue Rings. Topics: air-gapped, constant-storage, decision-engine, deterministic, edge-ai, fractal-intelligence, fractal-synthesis, github-pages, llm-alternative, low-latency, neuro-symbolic, polynomial-escape-dynamics, procedural-boundary-dynamics, python, system-one, type-safe",
       "author": {
         "name": "pCwOrM",
         "screenName": "pCwOrM"
@@ -73448,8 +73448,8 @@
       "verification": "由 GitHub 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
       "collectorSource": "github",
       "firstSeenAt": "2026-09-22T16:55:04.591Z",
-      "lastSeenAt": "2026-12-09T20:48:06.934Z",
-      "contentUpdatedAt": "2026-11-03T23:17:28.496Z"
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
+      "contentUpdatedAt": "2026-12-10T14:23:20.168Z"
     },
     {
       "id": "github-1381778618",
@@ -85275,7 +85275,7 @@
       "verification": "由 GitHub 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
       "collectorSource": "github",
       "firstSeenAt": "2026-09-24T04:45:30.867Z",
-      "lastSeenAt": "2026-12-09T20:48:06.934Z",
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
       "contentUpdatedAt": "2026-09-24T04:45:30.867Z"
     },
     {
@@ -96117,7 +96117,7 @@
       "verification": "由 GitHub 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
       "collectorSource": "github",
       "firstSeenAt": "2026-09-26T11:21:00.983Z",
-      "lastSeenAt": "2026-12-09T03:43:43.782Z",
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
       "contentUpdatedAt": "2026-09-26T11:21:00.983Z"
     },
     {
@@ -110909,7 +110909,7 @@
       "verification": "由 GitHub 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
       "collectorSource": "github",
       "firstSeenAt": "2026-10-01T05:47:32.009Z",
-      "lastSeenAt": "2026-12-09T20:48:06.934Z",
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
       "contentUpdatedAt": "2026-10-02T05:32:34.420Z"
     },
     {
@@ -111980,7 +111980,7 @@
       "verification": "由 GitHub 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
       "collectorSource": "github",
       "firstSeenAt": "2026-10-01T22:39:07.793Z",
-      "lastSeenAt": "2026-12-09T20:48:06.934Z",
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
       "contentUpdatedAt": "2026-10-01T22:39:07.793Z"
     },
     {
@@ -115187,7 +115187,7 @@
       "verification": "由 GitHub 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
       "collectorSource": "github",
       "firstSeenAt": "2026-10-03T11:36:10.199Z",
-      "lastSeenAt": "2026-12-09T03:43:43.782Z",
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
       "contentUpdatedAt": "2026-10-03T11:36:10.199Z"
     },
     {
@@ -120923,7 +120923,7 @@
       "verification": "由 GitHub 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
       "collectorSource": "github",
       "firstSeenAt": "2026-10-07T13:17:31.017Z",
-      "lastSeenAt": "2026-12-08T18:14:07.916Z",
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
       "contentUpdatedAt": "2026-10-07T13:17:31.017Z"
     },
     {
@@ -143249,7 +143249,7 @@
       "verification": "由 GitHub 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
       "collectorSource": "github",
       "firstSeenAt": "2026-11-08T05:56:14.211Z",
-      "lastSeenAt": "2026-12-09T20:48:06.934Z",
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
       "contentUpdatedAt": "2026-11-08T05:56:14.211Z"
     },
     {
@@ -144661,7 +144661,7 @@
       "verification": "由 GitHub 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
       "collectorSource": "github",
       "firstSeenAt": "2026-11-12T00:37:49.035Z",
-      "lastSeenAt": "2026-12-09T20:48:06.934Z",
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
       "contentUpdatedAt": "2026-11-12T00:37:49.035Z"
     },
     {
@@ -145893,7 +145893,7 @@
       "verification": "由 GitHub 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
       "collectorSource": "github",
       "firstSeenAt": "2026-11-16T06:21:02.278Z",
-      "lastSeenAt": "2026-11-24T22:22:11.005Z",
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
       "contentUpdatedAt": "2026-11-16T06:21:02.278Z"
     },
     {
@@ -147068,7 +147068,7 @@
       "verification": "由 GitHub 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
       "collectorSource": "github",
       "firstSeenAt": "2026-11-21T06:59:56.807Z",
-      "lastSeenAt": "2026-11-21T06:59:56.807Z",
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
       "contentUpdatedAt": "2026-11-21T06:59:56.807Z"
     },
     {
@@ -148336,7 +148336,7 @@
       "verification": "由 GitHub 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
       "collectorSource": "github",
       "firstSeenAt": "2026-11-27T08:21:20.139Z",
-      "lastSeenAt": "2026-12-08T18:14:07.916Z",
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
       "contentUpdatedAt": "2026-11-30T08:10:04.851Z"
     },
     {
@@ -149887,7 +149887,7 @@
       "verification": "由 GitHub 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
       "collectorSource": "github",
       "firstSeenAt": "2026-12-03T07:06:17.326Z",
-      "lastSeenAt": "2026-12-03T07:06:17.326Z",
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
       "contentUpdatedAt": "2026-12-03T07:06:17.326Z"
     },
     {
@@ -150388,7 +150388,7 @@
       "verification": "由 GitHub 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
       "collectorSource": "github",
       "firstSeenAt": "2026-12-04T20:45:11.970Z",
-      "lastSeenAt": "2026-12-05T07:38:22.354Z",
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
       "contentUpdatedAt": "2026-12-05T07:38:22.354Z"
     },
     {
@@ -150508,7 +150508,7 @@
       "verification": "由 GitHub 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
       "collectorSource": "github",
       "firstSeenAt": "2026-12-06T07:25:21.221Z",
-      "lastSeenAt": "2026-12-06T07:25:21.221Z",
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
       "contentUpdatedAt": "2026-12-06T07:25:21.221Z"
     },
     {
@@ -150715,7 +150715,7 @@
       "verification": "由 GitHub 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
       "collectorSource": "github",
       "firstSeenAt": "2026-12-07T07:59:39.186Z",
-      "lastSeenAt": "2026-12-09T20:48:06.934Z",
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
       "contentUpdatedAt": "2026-12-07T07:59:39.186Z"
     },
     {
@@ -151021,7 +151021,7 @@
       "verification": "由 Hacker News 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
       "collectorSource": "hackernews",
       "firstSeenAt": "2026-12-08T18:14:07.916Z",
-      "lastSeenAt": "2026-12-09T20:48:06.934Z",
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
       "contentUpdatedAt": "2026-12-08T18:14:07.916Z"
     },
     {
@@ -151199,7 +151199,7 @@
       "verification": "由 GitHub 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
       "collectorSource": "github",
       "firstSeenAt": "2026-12-09T20:48:06.934Z",
-      "lastSeenAt": "2026-12-09T20:48:06.934Z",
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
       "contentUpdatedAt": "2026-12-09T20:48:06.934Z"
     },
     {
@@ -151228,7 +151228,7 @@
       "verification": "由 GitHub 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
       "collectorSource": "github",
       "firstSeenAt": "2026-12-09T20:48:06.934Z",
-      "lastSeenAt": "2026-12-09T20:48:06.934Z",
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
       "contentUpdatedAt": "2026-12-09T20:48:06.934Z"
     },
     {
@@ -151288,14 +151288,130 @@
       "firstSeenAt": "2026-12-09T20:48:06.934Z",
       "lastSeenAt": "2026-12-09T20:48:06.934Z",
       "contentUpdatedAt": "2026-12-09T20:48:06.934Z"
+    },
+    {
+      "id": "github-1491245312",
+      "canonicalUrl": "https://github.com/Kiriketsuki/deKide",
+      "title": "Kiriketsuki/deKide",
+      "summary": "deKide: extensible zero-dependency CLI and library for calibrated decision models (Gemini Decision 1, TypeSafe Jev, custom providers)",
+      "text": "deKide: extensible zero-dependency CLI and library for calibrated decision models (Gemini Decision 1, TypeSafe Jev, custom providers)",
+      "author": {
+        "name": "Kiriketsuki",
+        "screenName": "Kiriketsuki"
+      },
+      "createdAt": "2026-12-10T12:02:04Z",
+      "platform": "GitHub",
+      "lang": "en",
+      "category": "资料与讨论",
+      "media": [],
+      "links": [
+        {
+          "url": "https://github.com/Kiriketsuki/deKide",
+          "title": "GitHub 仓库"
+        }
+      ],
+      "autoCollected": true,
+      "sourceUrl": "https://github.com/Kiriketsuki/deKide",
+      "verification": "由 GitHub 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
+      "collectorSource": "github",
+      "firstSeenAt": "2026-12-10T14:23:20.168Z",
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
+      "contentUpdatedAt": "2026-12-10T14:23:20.168Z"
+    },
+    {
+      "id": "github-1491331828",
+      "canonicalUrl": "https://github.com/clumsy-goose/jev-holdem",
+      "title": "clumsy-goose/jev-holdem",
+      "summary": "Heads-up no-limit Texas hold'em against TypeSafe Jev. The local engine deals and settles; Jev answers typed questions, and code composes the bet.",
+      "text": "Heads-up no-limit Texas hold'em against TypeSafe Jev. The local engine deals and settles; Jev answers typed questions, and code composes the bet.",
+      "author": {
+        "name": "clumsy-goose",
+        "screenName": "clumsy-goose"
+      },
+      "createdAt": "2026-12-10T13:19:06Z",
+      "platform": "GitHub",
+      "lang": "en",
+      "category": "资料与讨论",
+      "media": [],
+      "links": [
+        {
+          "url": "https://github.com/clumsy-goose/jev-holdem",
+          "title": "GitHub 仓库"
+        }
+      ],
+      "autoCollected": true,
+      "sourceUrl": "https://github.com/clumsy-goose/jev-holdem",
+      "verification": "由 GitHub 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
+      "collectorSource": "github",
+      "firstSeenAt": "2026-12-10T14:23:20.168Z",
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
+      "contentUpdatedAt": "2026-12-10T14:23:20.168Z"
+    },
+    {
+      "id": "github-1491291190",
+      "canonicalUrl": "https://github.com/joslynSmall/skill-funnel",
+      "title": "joslynSmall/skill-funnel",
+      "summary": "Three-tier lazy skill and deferred MCP router plugin for ZCode (L1 path/subdir, L2 triggers, L3 BM25 + TypeSafe Jev / local LLM) Topics: jev, lazy-loading, mcp, skills, zcode, zcode-plugin",
+      "text": "Three-tier lazy skill and deferred MCP router plugin for ZCode (L1 path/subdir, L2 triggers, L3 BM25 + TypeSafe Jev / local LLM) Topics: jev, lazy-loading, mcp, skills, zcode, zcode-plugin",
+      "author": {
+        "name": "joslynSmall",
+        "screenName": "joslynSmall"
+      },
+      "createdAt": "2026-12-10T12:44:02Z",
+      "platform": "GitHub",
+      "lang": "en",
+      "category": "资料与讨论",
+      "media": [],
+      "links": [
+        {
+          "url": "https://github.com/joslynSmall/skill-funnel",
+          "title": "GitHub 仓库"
+        }
+      ],
+      "autoCollected": true,
+      "sourceUrl": "https://github.com/joslynSmall/skill-funnel",
+      "verification": "由 GitHub 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
+      "collectorSource": "github",
+      "firstSeenAt": "2026-12-10T14:23:20.168Z",
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
+      "contentUpdatedAt": "2026-12-10T14:23:20.168Z"
+    },
+    {
+      "id": "github-1490623553",
+      "canonicalUrl": "https://github.com/sinhaarya04/jev-mcp",
+      "title": "sinhaarya04/jev-mcp",
+      "summary": "MCP server for TypeSafe's Jev typed-decision API: validated choice questions and research-paper screening",
+      "text": "MCP server for TypeSafe's Jev typed-decision API: validated choice questions and research-paper screening",
+      "author": {
+        "name": "sinhaarya04",
+        "screenName": "sinhaarya04"
+      },
+      "createdAt": "2026-12-10T00:48:56Z",
+      "platform": "GitHub",
+      "lang": "en",
+      "category": "资料与讨论",
+      "media": [],
+      "links": [
+        {
+          "url": "https://github.com/sinhaarya04/jev-mcp",
+          "title": "GitHub 仓库"
+        }
+      ],
+      "autoCollected": true,
+      "sourceUrl": "https://github.com/sinhaarya04/jev-mcp",
+      "verification": "由 GitHub 公开接口自动发现，关键词匹配，尚未人工核验；标题、简介和日期来自来源，是否实际使用 JEV 请查看原文。",
+      "collectorSource": "github",
+      "firstSeenAt": "2026-12-10T14:23:20.168Z",
+      "lastSeenAt": "2026-12-10T14:23:20.168Z",
+      "contentUpdatedAt": "2026-12-10T14:23:20.168Z"
     }
   ],
   "collection": {
     "schemaVersion": 1,
     "intervalHours": 6,
-    "lastRunAt": "2026-12-09T20:48:06.934Z",
+    "lastRunAt": "2026-12-10T14:23:20.168Z",
     "lastSuccessAt": "2026-11-29T07:18:46.108Z",
-    "lastContentChangeAt": "2026-12-09T20:48:06.934Z",
+    "lastContentChangeAt": "2026-12-10T14:23:20.168Z",
     "outcome": "partial",
     "added": 4,
     "updated": 2,
@@ -151304,40 +151420,40 @@
       {
         "id": "qmuse",
         "name": "QMuse / X 案例索引",
-        "status": "ok",
-        "checkedAt": "2026-12-09T20:48:06.934Z",
+        "status": "error",
+        "checkedAt": "2026-12-10T14:23:20.168Z",
         "lastSuccessAt": "2026-12-09T20:48:06.934Z",
-        "discovered": 202,
+        "discovered": 0,
         "added": 0,
         "updated": 0,
-        "skipped": 202,
-        "error": "",
+        "skipped": 0,
+        "error": "render.qmuse.pub 返回 HTTP 525",
         "cursor": null,
-        "consecutiveFailures": 0
+        "consecutiveFailures": 1
       },
       {
         "id": "github",
         "name": "GitHub 开源项目",
         "status": "partial",
-        "checkedAt": "2026-12-09T20:48:06.934Z",
+        "checkedAt": "2026-12-10T14:23:20.168Z",
         "lastSuccessAt": "2026-11-29T07:18:46.108Z",
-        "discovered": 53,
+        "discovered": 46,
         "added": 4,
         "updated": 2,
-        "skipped": 47,
+        "skipped": 40,
         "error": "1 条记录校验失败，未写入。",
         "cursor": {
-          "queuedThrough": "2026-12-09T20:48:06.934Z",
+          "queuedThrough": "2026-12-10T14:23:20.168Z",
           "windows": []
         },
-        "consecutiveFailures": 16
+        "consecutiveFailures": 17
       },
       {
         "id": "dev",
         "name": "DEV 技术文章",
         "status": "ok",
-        "checkedAt": "2026-12-09T20:48:06.934Z",
-        "lastSuccessAt": "2026-12-09T20:48:06.934Z",
+        "checkedAt": "2026-12-10T14:23:20.168Z",
+        "lastSuccessAt": "2026-12-10T14:23:20.168Z",
         "discovered": 0,
         "added": 0,
         "updated": 0,
@@ -151350,18 +151466,81 @@
         "id": "hackernews",
         "name": "Hacker News 分享",
         "status": "ok",
-        "checkedAt": "2026-12-09T20:48:06.934Z",
-        "lastSuccessAt": "2026-12-09T20:48:06.934Z",
-        "discovered": 2,
+        "checkedAt": "2026-12-10T14:23:20.168Z",
+        "lastSuccessAt": "2026-12-10T14:23:20.168Z",
+        "discovered": 1,
         "added": 0,
         "updated": 0,
-        "skipped": 2,
+        "skipped": 1,
         "error": "",
         "cursor": null,
         "consecutiveFailures": 0
       }
     ],
     "history": [
+      {
+        "startedAt": "2026-12-10T14:23:20.168Z",
+        "finishedAt": "2026-12-10T14:23:32.805Z",
+        "outcome": "partial",
+        "added": 4,
+        "updated": 2,
+        "removed": 0,
+        "total": 4849,
+        "sources": [
+          {
+            "id": "qmuse",
+            "name": "QMuse / X 案例索引",
+            "status": "error",
+            "checkedAt": "2026-12-10T14:23:20.168Z",
+            "lastSuccessAt": "2026-12-09T20:48:06.934Z",
+            "discovered": 0,
+            "added": 0,
+            "updated": 0,
+            "skipped": 0,
+            "error": "render.qmuse.pub 返回 HTTP 525",
+            "consecutiveFailures": 1
+          },
+          {
+            "id": "github",
+            "name": "GitHub 开源项目",
+            "status": "partial",
+            "checkedAt": "2026-12-10T14:23:20.168Z",
+            "lastSuccessAt": "2026-11-29T07:18:46.108Z",
+            "discovered": 46,
+            "added": 4,
+            "updated": 2,
+            "skipped": 40,
+            "error": "1 条记录校验失败，未写入。",
+            "consecutiveFailures": 17
+          },
+          {
+            "id": "dev",
+            "name": "DEV 技术文章",
+            "status": "ok",
+            "checkedAt": "2026-12-10T14:23:20.168Z",
+            "lastSuccessAt": "2026-12-10T14:23:20.168Z",
+            "discovered": 0,
+            "added": 0,
+            "updated": 0,
+            "skipped": 0,
+            "error": "",
+            "consecutiveFailures": 0
+          },
+          {
+            "id": "hackernews",
+            "name": "Hacker News 分享",
+            "status": "ok",
+            "checkedAt": "2026-12-10T14:23:20.168Z",
+            "lastSuccessAt": "2026-12-10T14:23:20.168Z",
+            "discovered": 1,
+            "added": 0,
+            "updated": 0,
+            "skipped": 1,
+            "error": "",
+            "consecutiveFailures": 0
+          }
+        ]
+      },
       {
         "startedAt": "2026-12-09T20:48:06.934Z",
         "finishedAt": "2026-12-09T20:48:16.565Z",
@@ -153810,69 +153989,6 @@
             "status": "ok",
             "checkedAt": "2026-11-18T07:21:22.935Z",
             "lastSuccessAt": "2026-11-18T07:21:22.935Z",
-            "discovered": 1,
-            "added": 0,
-            "updated": 0,
-            "skipped": 1,
-            "error": "",
-            "consecutiveFailures": 0
-          }
-        ]
-      },
-      {
-        "startedAt": "2026-11-17T20:51:08.172Z",
-        "finishedAt": "2026-11-17T20:51:17.636Z",
-        "outcome": "partial",
-        "added": 6,
-        "updated": 3,
-        "removed": 0,
-        "total": 4681,
-        "sources": [
-          {
-            "id": "qmuse",
-            "name": "QMuse / X 案例索引",
-            "status": "ok",
-            "checkedAt": "2026-11-17T20:51:08.172Z",
-            "lastSuccessAt": "2026-11-17T20:51:08.172Z",
-            "discovered": 202,
-            "added": 0,
-            "updated": 0,
-            "skipped": 202,
-            "error": "",
-            "consecutiveFailures": 0
-          },
-          {
-            "id": "github",
-            "name": "GitHub 开源项目",
-            "status": "partial",
-            "checkedAt": "2026-11-17T20:51:08.172Z",
-            "lastSuccessAt": "2026-11-15T06:21:56.145Z",
-            "discovered": 41,
-            "added": 4,
-            "updated": 3,
-            "skipped": 34,
-            "error": "2 条记录校验失败，未写入。",
-            "consecutiveFailures": 5
-          },
-          {
-            "id": "dev",
-            "name": "DEV 技术文章",
-            "status": "ok",
-            "checkedAt": "2026-11-17T20:51:08.172Z",
-            "lastSuccessAt": "2026-11-17T20:51:08.172Z",
-            "discovered": 2,
-            "added": 2,
-            "updated": 0,
-            "skipped": 0,
-            "error": "",
-            "consecutiveFailures": 0
-          },
-          {
-            "id": "hackernews",
-            "name": "Hacker News 分享",
-            "status": "ok",
-            "checkedAt": "2026-11-17T20:51:08.172Z",
-            "lastSuccessAt": "2026-11-17T20:51:08.172Z",
             "discovered": 1,
             "added": 0,
             "updated": 0,
